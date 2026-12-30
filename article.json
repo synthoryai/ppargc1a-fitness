@@ -1,0 +1,90 @@
+{
+  "repo": "ppargc1a-fitness",
+  "title": "Muscle PPARGC1A and change in aerobic fitness",
+  "units": "24 Stockholm and 13 São Paulo participants",
+  "level": "Intermediate-data reproduction",
+  "source": "Deposited GEO visit metadata and frozen normalized muscle RNA",
+  "scope": "Public metadata are downloaded and linked to normalized expression. The run omits raw CEL normalization and the earlier study’s individual data. The reported relative endpoint is retained even when its denominator cannot be reconstructed.",
+  "next": "Measure weight and absolute oxygen uptake at each visit. Standardize biopsy timing, exercise and RNA scale in a larger cohort.",
+  "field": "Exercise physiology · Muscle biopsy",
+  "lead": "Stockholm excluded a large positive correlation. São Paulo was inconclusive.",
+  "question": "Mulya et al. reported r = +0.54 in a 19-person exercise-plus-diet trial of older adults with obesity and insulin resistance (Figure 3C). Does a similarly large association recur in previously untrained men?",
+  "method": "We correlated changes in resting muscle PPARGC1A RNA and mass-relative oxygen uptake. Stockholm measured VO₂max after six weeks of cycling with a 24-hour posttraining biopsy. São Paulo measured VO₂peak after 18 weeks of running with a 48-hour biopsy. The original exercise-plus-diet comparison used qPCR fold induction. Our primary calculation uses changes on a log₂ RNA scale.",
+  "results": "Changes in resting muscle RNA and mass-relative oxygen uptake correlated at −0.317 (24 participants, 95% CI −0.639 to +0.099) in Stockholm and +0.090 (13, −0.485 to +0.611) in São Paulo. Only the Stockholm interval excludes +0.50. Both intervals include zero.",
+  "limit": "Training, timing, population, assay and exercise endpoints differ, including VO₂max versus VO₂peak. The earlier exercise-plus-diet study is an imperfect comparator. In São Paulo the listed mass repeats at follow-up and fails to reconstruct relative uptake within 1% in 12 of 13 people.",
+  "checks": "Using absolute oxygen uptake gave −0.295 and −0.193. A retrospective analysis expressing RNA change as a fold ratio gave −0.302 and +0.029 with relative uptake. These sensitivities do not establish a negative association.",
+  "refs": [
+    [
+      "Mulya et al. · exercise and diet intervention, Figure 3C",
+      "https://doi.org/10.1002/oby.21799"
+    ],
+    [
+      "Stockholm · cycling intervention and biopsy timing",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2886694/"
+    ],
+    [
+      "GSE35661 · Stockholm · baseline and training series",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE35661"
+    ],
+    [
+      "GSE111551 · São Paulo · aerobic training study and endpoint metadata",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111551"
+    ],
+    [
+      "GSM3034062 · Example study record · biopsy timing after training",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3034062"
+    ],
+    [
+      "Earlier response-stratified training analysis",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253010/"
+    ]
+  ],
+  "figures": [
+    {
+      "tab": "Mass-relative uptake",
+      "title": "Resting muscle RNA and measured fitness",
+      "caption": "Correlation between within-person changes in RNA and mass-relative oxygen uptake. Pointwise 95% Fisher intervals. The cohorts differ in intervention and timing.",
+      "axis": "Pearson r",
+      "digits": 3,
+      "rows": [
+        [
+          "Stockholm · 24",
+          "stockholm/r",
+          "stockholm/ci_low",
+          "stockholm/ci_high"
+        ],
+        [
+          "São Paulo · 13",
+          "sao_paulo/r",
+          "sao_paulo/ci_low",
+          "sao_paulo/ci_high"
+        ]
+      ],
+      "threshold": 0.5,
+      "threshold_label": "Large positive correlation"
+    },
+    {
+      "tab": "Absolute uptake",
+      "title": "Sensitivity to the oxygen uptake scale",
+      "caption": "Correlation between within-person changes in RNA and absolute oxygen uptake. Pointwise 95% Fisher intervals. The cohorts differ in intervention and timing.",
+      "axis": "Pearson r",
+      "digits": 3,
+      "rows": [
+        [
+          "Stockholm · 24",
+          "stockholm/r_absolute",
+          "stockholm/ci_absolute_low",
+          "stockholm/ci_absolute_high"
+        ],
+        [
+          "São Paulo · 13",
+          "sao_paulo/r_absolute",
+          "sao_paulo/ci_absolute_low",
+          "sao_paulo/ci_absolute_high"
+        ]
+      ]
+    }
+  ],
+  "absolute": 1e-10,
+  "relative": 0
+}

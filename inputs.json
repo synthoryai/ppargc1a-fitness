@@ -1,0 +1,30 @@
+{
+  "GSE18583_family.xml.tgz": {
+    "bytes": 6516631,
+    "sha256": "ab8a705e4577dd9543f19de2da53d5b2ad47daa1e045e5be822ff7df9ce77bf7",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE18nnn/GSE18583/miniml/GSE18583_family.xml.tgz"
+  },
+  "GSE35659_family.xml.tgz": {
+    "bytes": 19255448,
+    "sha256": "db798f0d341675f27e8baf3fefff27d2f1138fcf0f09a2cb0a46dfba7ade90cd",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35659/miniml/GSE35659_family.xml.tgz"
+  },
+  "GSE35661_family.xml.tgz": {
+    "bytes": 25796989,
+    "sha256": "88efa4aa3e38ce09e7281687980cef6cc2ee2231b10b9b92d9b45d37498f47ae",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35661/miniml/GSE35661_family.xml.tgz"
+  },
+  "GSE111551_family.xml.tgz": {
+    "bytes": 26595936,
+    "sha256": "27129ca5281a0e24bcb2570c97a12cfaf70f89e8e4b69149a1101679632d2dfc",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111551/miniml/GSE111551_family.xml.tgz"
+  },
+  "sao_paulo.json": {
+    "bytes": 884,
+    "sha256": "2156c476081e81ec39f6c4666f3263885f5e6de13a86fefe63fea16fb728b606"
+  },
+  "stockholm.json": {
+    "bytes": 1533,
+    "sha256": "51ccf80af6ba2721f24526b834b3d9214d32f07fccbeedd00c3a5369eff186d7"
+  }
+}
