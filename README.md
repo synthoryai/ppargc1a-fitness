@@ -1,6 +1,6 @@
 # Muscle PPARGC1A and change in aerobic fitness
 
-Stockholm excluded a large positive correlation. São Paulo was inconclusive.
+The Stockholm data excluded a correlation of +0.50. São Paulo remained inconclusive, and the reported follow-up weights raise a question about the fitness measurement.
 
 [Interactive article](https://synthoryai.github.io/ppargc1a-fitness/) · [Methods and decisions](METHODS.md) · [Full verification runs](https://github.com/synthoryai/ppargc1a-fitness/actions/workflows/verify.yml) · [CSV](docs/estimates.csv) · [JSON](docs/evidence.json)
 
@@ -8,9 +8,9 @@ Stockholm excluded a large positive correlation. São Paulo was inconclusive.
 
 We correlated changes in resting muscle PPARGC1A RNA and mass-relative oxygen uptake. Stockholm measured VO₂max after six weeks of cycling with a 24-hour posttraining biopsy. São Paulo measured VO₂peak after 18 weeks of running with a 48-hour biopsy. The original exercise-plus-diet comparison used qPCR fold induction. Our primary calculation uses changes on a log₂ RNA scale.
 
-Changes in resting muscle RNA and mass-relative oxygen uptake correlated at −0.317 (24 participants, 95% CI −0.639 to +0.099) in Stockholm and +0.090 (13, −0.485 to +0.611) in São Paulo. Only the Stockholm interval excludes +0.50. Both intervals include zero.
+Changes in resting muscle RNA and mass-relative oxygen uptake correlated at −0.317 (24 participants, 95% CI −0.639 to +0.099) in Stockholm and +0.090 (13, −0.485 to +0.611) in São Paulo. Only the Stockholm interval excludes +0.50. Both intervals include zero. In São Paulo, all 13 listed follow-up weights repeated baseline. Dividing absolute oxygen uptake by the recorded weight gave values more than 1% away from the deposited relative uptake for 12 of 13 participants. We retained the deposited endpoint.
 
-Training, timing, population, assay and exercise endpoints differ, including VO₂max versus VO₂peak. The earlier exercise-plus-diet study is an imperfect comparator. In São Paulo the listed mass repeats at follow-up and fails to reconstruct relative uptake within 1% in 12 of 13 people.
+Training, timing, population, assay and exercise endpoints differ, including VO₂max versus VO₂peak. The earlier exercise-plus-diet study is an imperfect comparator. The São Paulo records cannot distinguish a repeated weight entry from another cause of the discrepancy. Visit-specific weights would let us check the denominator.
 
 ## Reproduce
 
@@ -18,7 +18,7 @@ Training, timing, population, assay and exercise endpoints differ, including VO�
 
 Public metadata are downloaded and linked to normalized expression. The run omits raw CEL normalization and the earlier study’s individual data. The reported relative endpoint is retained even when its denominator cannot be reconstructed.
 
-The starting inputs are Deposited GEO visit metadata and frozen normalized muscle RNA. [Manifest](inputs.json) · [Reference answers](expected.json) · [Study implementation](study.py)
+Inputs include deposited GEO visit metadata and frozen normalized muscle RNA. [Manifest](inputs.json) · [Reference answers](expected.json) · [Study implementation](study.py)
 
 Use 64-bit CPython 3.13.5. The example below uses Windows PowerShell.
 
